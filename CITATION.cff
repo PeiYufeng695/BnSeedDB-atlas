@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use BnSeedDB, please cite the accompanying manuscript."
+title: "BnSeedDB: a developmental co-expression atlas of Brassica napus seeds"
+version: 0.2
+date-released: 2026-12-08
+license: CC-BY-4.0
