@@ -1,5 +1,7 @@
 # BnSeedDB v0.2
 
+**在线访问**：<https://peiyufeng695.github.io/BnSeedDB-atlas/>
+
 **甘蓝型油菜（Brassica napus, cv. ZS11）种子发育共表达图谱 · 14–64 DAF**
 
 一个可离线打开的静态数据库：不需要服务器、不需要联网，双击 `index.html` 即可使用。
@@ -52,12 +54,11 @@ kme <- read.delim("data/genes_kme_gs.tsv")
 subset(kme, module == "black" & abs(kME) > 0.8)
 ```
 
-## 部署
+## 部署（已完成）
 
-1. 新建 GitHub 仓库（Public），把 `database_github/` 里的内容传到根目录；
-2. Settings → Pages → Source 选 `main` / `/ (root)`；
-3. 约一分钟后访问 `https://<用户名>.github.io/<仓库名>/`；
-4. 如需 DOI：在 Zenodo 里关联该仓库，或上传 `database_github.zip` 获取 DOI。
+本站已部署于 GitHub Pages：<https://peiyufeng695.github.io/BnSeedDB-atlas/>
+
+如需重新部署或迁移：建 Public 仓库 → 上传本目录内容（`index.html` 必须在根目录）→ Settings → Pages → 选 `main` / `(root)` → 等 1–3 分钟。
 
 ## 数据来源与边界
 
